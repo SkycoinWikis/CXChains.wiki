@@ -184,3 +184,5 @@ uses `bc.FlipBit` to change one of the cells of the matrix to 0.
 Now, this should be enough to give you a quick introduction to what you can
 do. Now, let us go into the details of how to set up a development environment
 and create your own CX blockchain.
+
+Continue with the Setup Process for your OS: [Windows 10](./get-started-windows-10) / macOS / *nix
