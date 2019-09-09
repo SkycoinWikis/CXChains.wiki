@@ -26,3 +26,5 @@ Lastly, any field related to the configuration of a cryptocurrency should be ign
 - `unconfirmed_burn_factor`
 - `max_coin_supply`
 - `user_burn_factor`
+
+[NEXT ->](./basics-initializing-a-cx-chain)
