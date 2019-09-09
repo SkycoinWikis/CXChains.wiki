@@ -9,7 +9,7 @@
 [Windows 10](./get-started-windows-10)\
 macOS\
 *nix\
-[Examples](./get-started-examples]
+[Examples](./get-started-examples)
 ***
 **Basics**\
 Intro\
