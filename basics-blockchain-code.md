@@ -64,3 +64,5 @@ Although the other segments can also be used to preserve the state of a CX chain
 ### Heap Segment
 
 The heap segment should be seen as an auxiliary mechanism for storing data in a CX chain. Although variables in function calls can point to objects in the heap, these objects will sooner or later be destroyed by the garbage collector if the function call containing that local variable has finished its execution. However, the heap segment works well together with the data segment, as the heap segment allows a CX chain to have pointer global variables, slices and strings, as these are objects that are always allocated in the heap segment in CX.
+
+[NEXT ->](./basics-transaction-code)
