@@ -12,9 +12,9 @@ macOS\
 [Examples](./get-started-examples)
 ***
 **Basics**\
-Intro\
-Blockchain Code (BC)\
-Transaction code (TC)\
+[Intro](./basics-intro)\
+[Blockchain Code (BC)](./basics-blockchain-code)\
+[Transaction code (TC)](./basics-transaction-code)\
 Merging BC and TC\
 Coin Templates\
 Genesis Address and Genesis Private and Public Keys\
