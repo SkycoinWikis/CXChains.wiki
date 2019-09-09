@@ -1,0 +1,32 @@
+[**HOME**](../../SkycoinProject/wiki) » [**CX**](../../CX/wiki) » [**CXCHAINS**](../../CXChains/wiki) 
+***
+
+**Roadmap**\
+**Changelog**
+***
+**Get Started**\
+Windows 10\
+macOS\
+*nix
+***
+**Basics**\
+Intro\
+Blockchain Code (BC)\
+Transaction code (TC)\
+Merging BC and TC\
+Coin Templates\
+Genesis Address and Genesis Private and Public Keys\
+fiber.toml Configuration File\
+Initializing a CX Chain\
+Publisher and Peer Nodes\
+Wallet\
+Testing and Injecting Transactions\
+***
+**Tutorials**
+***
+**Open Source Projects**\
+[Apps](./#apps)\
+[Games](./#games)\
+[Others](./#others)
+***
+[**Social Networks**](./#social-networks)
