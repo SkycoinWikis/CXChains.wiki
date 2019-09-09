@@ -13,4 +13,4 @@ In order to create a CX chain, a number of parameters need to be set first in di
 
 For any encountered bug or feature request, we encourage the reader to [create a Github issue](https://github.com/skycoin/cx/issues/new/choose) with the inquiry.
 
-<div style="text-align: right"> <a> href="./basics-blockchain-code)">NEXT -></a> </div>
+[NEXT ->](./basics-blockchain-code)
