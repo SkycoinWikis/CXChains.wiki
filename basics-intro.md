@@ -13,23 +13,4 @@ In order to create a CX chain, a number of parameters need to be set first in di
 
 For any encountered bug or feature request, we encourage the reader to [create a Github issue](https://github.com/skycoin/cx/issues/new/choose) with the inquiry.
 
-Table of Contents
-=================
-
-   * [Blockchain Code](#blockchain-code)
-      * [Program State](#program-state)
-      * [Program State Structure](#program-state-structure)
-         * [Code Segment](#code-segment)
-         * [Stack Segment](#stack-segment)
-         * [Data Segment](#data-segment)
-         * [Heap Segment](#heap-segment)
-   * [Transaction Code](#transaction-code)
-   * [Merging the Blockchain and Transaction Codes](#merging-the-blockchain-and-transaction-codes)
-   * [Coin Templates](#coin-templates)
-   * [Genesis Address and Genesis Private and Public Keys](#genesis-address-and-genesis-private-and-public-keys)
-   * [fiber.toml Configuration File](#fibertoml-configuration-file)
-   * [Initializing a CX Chain](#initializing-a-cx-chain)
-   * [Publisher and Peer Nodes](#publisher-and-peer-nodes)
-   * [Wallet](#wallet)
-      * [Seed](#seed)
-   * [Testing and Injecting Transactions](#testing-and-injecting-transactions)
+[NEXT ->](./basics-blockchain-code)
