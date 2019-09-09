@@ -26,3 +26,5 @@ cx --peer --genesis-address $GENESIS_ADDRESS \
 The data directory for the publisher node is stored at `$HOME/.cxcoin`, while the data directory for the peer node is stored at `tmp/6001`. This will be changed in the future, as the peer node's data will be deleted every time the server storing the data directory is rebooted.
 
 Note that if a new CX chain (a different blockchain code) needs to be created, the data directory of the peer node is required to be manually deleted (for example, by running the command `rm -r /tmp/6001`).
+
+[NEXT ->](./basics-wallet)
