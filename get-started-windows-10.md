@@ -52,7 +52,7 @@ cd %CXPATH%
 cx --blockchain --heap-initial 100 --stack-size 100 --secret-key %SECRET_KEY% --public-key %PUBLIC_KEY% ./examples/blockchain/counter-bc.cx
 ```
 > !!!
-# -> until here it works then it will give an error atm
+# -> until here it works then it will give an error atm (see [Issue #466](https://github.com/skycoin/cx/issues/466)
 > !!!
 ### Saving Output in fiber.toml
 because genesis_signature_str wasnt updated in fiber.toml i did it manually
