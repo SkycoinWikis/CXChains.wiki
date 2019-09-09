@@ -22,7 +22,7 @@ fiber.toml Configuration File\
 Initializing a CX Chain\
 Publisher and Peer Nodes\
 Wallet\
-Testing and Injecting Transactions\
+Testing and Injecting Transactions
 ***
 **Tutorials**
 ***
