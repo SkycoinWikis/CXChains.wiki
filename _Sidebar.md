@@ -15,14 +15,14 @@ macOS\
 [Intro](./basics-intro)\
 [Blockchain Code (BC)](./basics-blockchain-code)\
 [Transaction code (TC)](./basics-transaction-code)\
-Merging BC and TC\
-Coin Templates\
-Genesis Address and Genesis Private and Public Keys\
-fiber.toml Configuration File\
-Initializing a CX Chain\
-Publisher and Peer Nodes\
-Wallet\
-Testing and Injecting Transactions
+[Merging BC and TC](./basics-merging-bc-and-tc)\
+[Coin Templates](./basics-coin-templates)\
+[Genesis Address and Genesis Private and Public Keys](./basics-genesis-address-and-genesis-private-and-public-keys)\
+[fiber.toml Configuration File](./basics-fibertoml-configuration-file)\
+[Initializing a CX Chain](./basics-initializing-a-cx-chain)\
+[Publisher and Peer Nodes](./basics-and-peer-nodes)\
+[Wallet](./basics-wallet)\
+[Testing and Injecting Transactions](./basics-testing-and-injecting-transactions)
 ***
 **Tutorials**
 ***
