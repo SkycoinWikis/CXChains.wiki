@@ -8,7 +8,8 @@
 [Intro](./get-started-intro)\
 [Windows 10](./get-started-windows-10)\
 macOS\
-*nix
+*nix\
+[Examples](./get-started-examples]
 ***
 **Basics**\
 Intro\
