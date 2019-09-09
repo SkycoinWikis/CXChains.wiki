@@ -39,3 +39,5 @@ The output of this command will be similar to the one below:
 The bits of interest from this output are the values of the JSON keys `address`, `public_key` and `secret_key`.
 
 These values are used for editing the file `fiber.toml`, with the exception of `secret_key`. At the moment, the modification of this file needs to be done manually, but this process should be performed automatically in later versions of CX. The value of the secret key must be kept secret, as the name implies, as this key could be used to sign transactions by anyone who posseses it.
+
+[NEXT ->](./basics-fibertoml-configuration-file)
