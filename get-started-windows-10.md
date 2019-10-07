@@ -3,6 +3,8 @@
 
 # CX Chains on Windows 10 - Setup
 
+> !! Note atm cx chains doesn't work for windows 10, this is just a start of a tutorial up until the first errors.
+
 In this tutorial we will get to run the first cx-chains-tutorial on Windows 10.
 
 ## Table of Contents
